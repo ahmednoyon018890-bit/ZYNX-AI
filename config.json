@@ -1,6 +1,6 @@
 {
-  "facebookAccount": {
-    "email": "",
+  "facebookAccount": Ahmed Noyon {
+    "email": ""arafatnoyon018890@gmail.com,
     "password": "",
     "2FASecret": "",
     "i_user": "",
@@ -12,8 +12,8 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
-  "nickNameBot": "ZYNX AI",
-  "prefix": "/",
+  "nickNameBot": "ULALA",
+  "prefix": "/".
   "enableTypingIndicator": true,
   "notesTypingIndicator": "true = show 'is typing...' for the humanizer delay before replying | false = reply instantly, no typing shown",
   "humanizer": {
@@ -37,7 +37,7 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61596690328595"
+    "61596503390033"
   ],
   "reactUnsend": {
     "enable": true,
