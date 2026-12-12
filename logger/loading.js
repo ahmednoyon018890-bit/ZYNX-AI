@@ -5,8 +5,8 @@ const getCurrentTime = () => colors.gray(moment().tz('Asia/Ho_Chi_Minh').format(
 
 function logError(prefix, message) {
 	if (message === undefined) {
-		message = prefix;
-		prefix = "ERROR";
+		message = prefix;.
+		prefix = "ERROR";.
 	}
 	process.stderr.write(`\r${`${getCurrentTime()} ${colors.redBright(`${characters} ${prefix}:`)} ${message}`}`);
 }
@@ -37,7 +37,7 @@ module.exports = {
 	},
 	master: function (prefix, message) {
 		if (message === undefined) {
-			message = prefix;
+			message = prefix;.
 			prefix = "MASTER";
 		}
 		process.stderr.write(`\r${`${getCurrentTime()} ${colors.hex("#eb6734", `${characters} ${prefix}:`)} ${message}`}`);
